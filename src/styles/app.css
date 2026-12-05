@@ -1,8 +1,3 @@
-.countdown-stage {
-  /* 原站用 600vh 驱动 WebGL 时钟，这里没有那层画面，收成一屏 */
-  height: 100dvh;
-}
-
 .media-modal-close {
   position: sticky;
   top: 12px;
