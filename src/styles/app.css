@@ -1,0 +1,40 @@
+.countdown-stage {
+  /* 原站用 600vh 驱动 WebGL 时钟，这里没有那层画面，收成一屏 */
+  height: 100dvh;
+}
+  position: sticky;
+  top: 12px;
+  float: right;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  margin: 12px 12px 0 0;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+.media-modal-body {
+  padding: 8px 28px 32px;
+}
+
+.media-modal-body video,
+.media-modal-body img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.photo-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.media-modal-link {
+  display: inline-flex;
+  margin-top: 16px;
+  color: inherit;
+}

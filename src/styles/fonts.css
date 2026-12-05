@@ -1,0 +1,32 @@
+/* 快照里的字体在本地，覆盖原样式里指向 CDN 的字体地址 */
+@font-face {
+  font-family: AntiqueLegacy;
+  src: url("/fonts/AntiqueLegacy-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AntiqueLegacy;
+  src: url("/fonts/AntiqueLegacy-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: AntiqueLegacy;
+  src: url("/fonts/AntiqueLegacy-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: FragmentMono;
+  src: url("/fonts/FragmentMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

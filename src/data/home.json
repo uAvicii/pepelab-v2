@@ -1,0 +1,1026 @@
+{
+  "hero": {
+    "headline1": "Make the",
+    "headline2": "new normal",
+    "tagline": "How we work is changing shape.\nSo is what’s possible."
+  },
+  "clock": {
+    "headline": "Make commerce better for everyone.",
+    "body": "Every 26 seconds, a merchant makes their first sale on Shopify. That kind of scale changes the job and how we approach design.",
+    "ctaLabel": "Our design philosophy"
+  },
+  "carouselCopy": {
+    "headline1": "Design",
+    "headline2": "in public",
+    "tagline": "Ideas and conversations shaping how we design at Shopify."
+  },
+  "nextEvent": {
+    "title": "Open Studio NYC",
+    "date": "Dec 2",
+    "url": "https://luma.com/1jsc1xzx",
+    "imageSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/purple-gradient-bg-turbulent-crop-64x64.gif"
+  },
+  "studio": {
+    "imageSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/designstudio-d-1600x893.jpg",
+    "description": "The Studio is a new in-person space for Shopify designers in New York."
+  },
+  "manifesto": {
+    "headline": "Design is how we make the future concrete.",
+    "body": "<p>It turns an idea into something we can hold, inspect, and interrogate.</p>\n<p>It replaces vague words with real choices.</p>\n<p>Design has never mattered more. We've entered the age of AI—the most disruptive shift of technology in our lifetime.</p>\n<p>What AI becomes isn't fixed. It will be shaped by the people who build it. It will be shaped by designers like you.</p>\n<p>Everything around us was designed by someone. The products in our hands. The spaces we live in. The interfaces we trust.</p>\n<p>Design choices that become industry standards.</p>\n<p>How a cursor glides across the screen. The difference between a blue and green text bubble. And how six digits sent over SMS became the fastest way to buy something.</p>\n<p>[manifesto-break]</p>\n<p>This is a world-shaping company.</p>\n<p>Every 26 seconds, an entrepreneur makes their first sale on Shopify.</p>\n<p>There's no company that has done more to bend the curve on entrepreneurship, to expand the number of people who can turn their dreams into their day jobs.</p>\n<p>When you work at Shopify, you are not responsible for polishing the interface of some random backend. You are shaping commerce, defining the way millions of entrepreneurs and hundreds of millions of buyers do business.</p>\n<p>That kind of scale changes the job. The things we design and build don't just become features on our platform. They create industry standards.</p>\n<p>We don't hire for the basics. Clarity, approachability, hierarchy, structure—this is the floor.</p>\n<p>We hire for the part that can't be reduced to a checklist.</p>\n<p>Beauty. Voice. Boldness. Restraint. Work that creates an emotional response, not just understanding.</p>\n<p>For too long, design has tried to justify itself by trying to speak in metrics or objective heuristics like accessibility.</p>\n<p>It's understandable: numbers feel safe. And meeting specific criteria is easier than debating what is beautiful. But safety and ease are not how we define quality.</p>\n<p>[manifesto-break]</p>\n<p>We're after something more lasting. The feeling that something is inevitable once you see it. Hard to define, easy to recognize. An instant classic.</p>\n<p>That standard demands vision and the courage to choose. Because there will always be a million reasons not to pursue fragile ideas. To follow the market, or to A/B test your way into sameness. But the only way to break through the status quo is to do things differently.</p>\n<p>Design at Shopify leans into the subjective. When you design here, how it feels is as good of an argument as how it works.</p>\n<p>[manifesto-break]</p>\n<p>Everyone at Shopify is here for one mission: make commerce better for everyone.</p>\n<p>Designers do that by bringing order to a complex, messy ecosystem. We craft new modes for doing business by following our instincts and pushing what's possible. And we're taking this paradigm-shifting moment to put design back in the driver's seat to shape and form what comes next.</p>\n<p>Our goals are simple:</p>\n<p>Hire the best people.<br>Build an environment where they can do the best work of their careers.<br>Define the interaction patterns of AI in commerce.</p>\n<p>That's it.</p>"
+  },
+  "heroColumns": [
+    {
+      "offset": 0,
+      "cards": [
+        {
+          "slug": "shopify-bfcm-2026",
+          "title": "Shopify BFCM 2026",
+          "aspect": 1.7730496453900708,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-bfcm-2026.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-bfcm-2026-750x423.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify BFCM 2026",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-bfcm-2026.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-bfcm-2026-750x423.jpg",
+            "link": "https://bfcm.shop/"
+          },
+          "wrapperStyle": "--hero-card-delay:2s;--card-x:-350px;--card-y:300px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "duo-studio",
+          "title": "Duo Studio",
+          "aspect": 1,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/duo-landing-1440.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/duo-landing-poster-750x750.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Duo Studio",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/duo-landing-1440.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/duo-landing-poster-1200x1200.jpg",
+            "link": "/duo"
+          },
+          "wrapperStyle": "--hero-card-delay:2.2s;--card-x:-350px;--card-y:400px;--card-dur:1.7s;--card-bg:#fff"
+        },
+        {
+          "slug": "canvas",
+          "title": "Canvas",
+          "aspect": 1.7772511848341233,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-canvas.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-canvas-750x422.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Canvas",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-canvas.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-canvas-1200x675.jpg",
+            "link": "https://www.shopify.com/news/introducing-canvas"
+          },
+          "wrapperStyle": "--hero-card-delay:2.4s;--card-x:-350px;--card-y:500px;--card-dur:1.9s;--card-bg:#fff"
+        },
+        {
+          "slug": "markets-graph",
+          "title": "Markets Graph",
+          "aspect": 1.6339869281045751,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/markets2.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.32.48%E2%80%AFPM-750x459.png",
+          "modal": {
+            "type": "video",
+            "title": "Markets Graph",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/markets2.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.32.48%E2%80%AFPM-1200x735.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.6s;--card-x:-350px;--card-y:600px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "onboarding-graphic",
+          "title": "Onboarding Graphic",
+          "aspect": 1.0190217391304348,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/hover.mov",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2012.40.04%E2%80%AFPM-750x736.png",
+          "modal": {
+            "type": "video",
+            "title": "Onboarding Graphic",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/hover.mov",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2012.40.04%E2%80%AFPM-1200x1178.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.8s;--card-x:-350px;--card-y:700px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "renaissance",
+          "title": "Renaissance",
+          "aspect": 1.2116316639741518,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/f0b176459b1f4b70944c29b2ee1199f2.HD-1080p-7.2Mbps-79589571.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/hero-renaissance-midposter-750x619.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Renaissance",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/f0b176459b1f4b70944c29b2ee1199f2.HD-1080p-7.2Mbps-79589571.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/hero-renaissance-midposter-1200x991.jpg",
+            "link": "https://x.com/Danetag/status/2001335712982147307?s=20"
+          },
+          "wrapperStyle": "--hero-card-delay:3s;--card-x:-350px;--card-y:800px;--card-dur:1.7s;--card-bg:#fff"
+        },
+        {
+          "slug": "sidekick",
+          "title": "Sidekick",
+          "aspect": 1.2116316639741518,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/7e77055da5174bdbb4a1f623f333ae36.HD-1080p-3.3Mbps-79589500.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/7e77055da5174bdbb4a1f623f333ae36.thumbnail.0000000000-750x619.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Sidekick",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/7e77055da5174bdbb4a1f623f333ae36.HD-1080p-3.3Mbps-79589500.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/7e77055da5174bdbb4a1f623f333ae36.thumbnail.0000000000-1200x990.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.2s;--card-x:-350px;--card-y:900px;--card-dur:1.9s;--card-bg:#fff"
+        },
+        {
+          "slug": "thinker-promo",
+          "title": "Tinker",
+          "aspect": 1.0760401721664274,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/c4ce944e_tinker_green_background.mov",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.30.01%E2%80%AFPM-750x697.png",
+          "modal": {
+            "type": "video",
+            "title": "Tinker",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/c4ce944e_tinker_green_background.mov",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.30.01%E2%80%AFPM-1200x1116.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.4000000000000004s;--card-x:-350px;--card-y:1000px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "send-money",
+          "title": "Send Money",
+          "aspect": 0.5882352941176471,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1d8d21f862c04e0eb0ca98c045d72f99.HD-1080p-7.2Mbps-79590710.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1d8d21f862c04e0eb0ca98c045d72f99.thumbnail.0000000000-750x1275.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Send Money",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/1d8d21f862c04e0eb0ca98c045d72f99.HD-1080p-7.2Mbps-79590710.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/1d8d21f862c04e0eb0ca98c045d72f99.thumbnail.0000000000-1200x2040.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.6s;--card-x:-350px;--card-y:1100px;--card-dur:1.5s;--card-bg:#fff"
+        }
+      ]
+    },
+    {
+      "offset": 0.08,
+      "cards": [
+        {
+          "slug": "shopify-supply",
+          "title": "Shopify Supply",
+          "aspect": 1,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-supply.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-supply-400x400.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify Supply",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-supply.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-supply.jpg",
+            "link": "https://shopify.supply/"
+          },
+          "wrapperStyle": "--hero-card-delay:2.06s;--card-x:0px;--card-y:300px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "shopify-mobile-app",
+          "title": "Shopify Mobile",
+          "aspect": 1.5,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-mobile-app-full.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-mobile-app-750x500.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify Mobile",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-mobile-app-full.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-mobile-app-1200x800.jpg",
+            "link": "https://x.com/MSchwaibold/status/2116172488413425911"
+          },
+          "wrapperStyle": "--hero-card-delay:2.2600000000000002s;--card-x:0px;--card-y:400px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "everywhere",
+          "title": "Everywhere ",
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/f283e704_everywhere.mov",
+          "posterSrc": null,
+          "modal": {
+            "type": "video",
+            "title": "Everywhere ",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/f283e704_everywhere.mov",
+            "poster": null,
+            "link": "https://tympanus.net/codrops/2026/06/26/engineering-the-web-experience-behind-shopifys-spring-26-edition-everywhere/"
+          },
+          "wrapperStyle": "--hero-card-delay:2.46s;--card-x:0px;--card-y:500px;--card-dur:1.7s;--card-bg:#fff"
+        },
+        {
+          "slug": "shop-week-2",
+          "title": "Shop Week",
+          "aspect": 0.5738332058148432,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/6b11e08a_post03-reel-flowers-260326.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2012.56.36%E2%80%AFPM-750x1307.png",
+          "modal": {
+            "type": "video",
+            "title": "Shop Week",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/6b11e08a_post03-reel-flowers-260326.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2012.56.36%E2%80%AFPM-750x1307.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.66s;--card-x:0px;--card-y:600px;--card-dur:1.9s;--card-bg:#fff"
+        },
+        {
+          "slug": "julian-prototype-1",
+          "title": "Immersive Search",
+          "aspect": 0.5882352941176471,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1d2e7cf086874ef38ad6724985a7c250.HD-1080p-7.2Mbps-79931307.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1d2e7cf086874ef38ad6724985a7c250.thumbnail.0000000000-750x1275.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Immersive Search",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/1d2e7cf086874ef38ad6724985a7c250.HD-1080p-7.2Mbps-79931307.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/1d2e7cf086874ef38ad6724985a7c250.thumbnail.0000000000-1200x2040.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.8600000000000003s;--card-x:0px;--card-y:700px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "luke-prototype-2",
+          "title": "Shop App Card Stacks",
+          "aspect": 0.5882352941176471,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/d26134546b0f4bd096ff696d4cbac166.HD-1080p-3.3Mbps-79590167.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/d26134546b0f4bd096ff696d4cbac166.thumbnail.0000000000-750x1275.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shop App Card Stacks",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/d26134546b0f4bd096ff696d4cbac166.HD-1080p-3.3Mbps-79590167.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/d26134546b0f4bd096ff696d4cbac166.thumbnail.0000000000-1200x2040.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.06s;--card-x:0px;--card-y:800px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "card-sorting",
+          "title": "Card Sorting",
+          "aspect": 1.2116316639741518,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/562007d0b67b419fa723e5f6ebc68c39.HD-1080p-7.2Mbps-79953585.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/562007d0b67b419fa723e5f6ebc68c39.thumbnail.0000000000-750x619.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Card Sorting",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/562007d0b67b419fa723e5f6ebc68c39.HD-1080p-7.2Mbps-79953585.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/562007d0b67b419fa723e5f6ebc68c39.thumbnail.0000000000-1200x990.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.2600000000000002s;--card-x:0px;--card-y:900px;--card-dur:1.7s;--card-bg:#fff"
+        }
+      ]
+    },
+    {
+      "offset": 0.16,
+      "cards": [
+        {
+          "slug": "shopify-editions-fall-2026",
+          "title": "Shopify Editions Fall ’26",
+          "aspect": 1,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-editions-fall-2026.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-editions-fall-2026-400x400.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify Editions Fall ’26",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-editions-fall-2026.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-editions-fall-2026.jpg",
+            "link": "https://www.shopify.com/editions/fall2026"
+          },
+          "wrapperStyle": "--hero-card-delay:2.12s;--card-x:350px;--card-y:300px;--card-dur:1.9s;--card-bg:#fff"
+        },
+        {
+          "slug": "shopify-admin-new-look",
+          "title": "Shopify Admin",
+          "aspect": 1.5,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-admin-new-look.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-admin-new-look-750x500.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify Admin",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-admin-new-look.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/shopify-admin-new-look-1200x801.jpg",
+            "link": "https://www.shopify.com/blog/admin-new-look"
+          },
+          "wrapperStyle": "--hero-card-delay:2.3200000000000003s;--card-x:350px;--card-y:400px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "basket",
+          "title": "Basket",
+          "aspect": 1.0013351134846462,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/d6e0634e_baskets-flare.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.32.11%E2%80%AFPM-750x749.png",
+          "modal": {
+            "type": "video",
+            "title": "Basket",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/d6e0634e_baskets-flare.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.32.11%E2%80%AFPM-1200x1198.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.52s;--card-x:350px;--card-y:500px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "start-page",
+          "title": "Start Page Hero",
+          "aspect": 1.021798365122616,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/fa87356e_startpage-hero-mobile-loop-eng.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.33.40%E2%80%AFPM-750x734.png",
+          "modal": {
+            "type": "video",
+            "title": "Start Page Hero",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/fa87356e_startpage-hero-mobile-loop-eng.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%202.33.40%E2%80%AFPM-1200x1174.png",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:2.72s;--card-x:350px;--card-y:600px;--card-dur:1.7s;--card-bg:#fff"
+        },
+        {
+          "slug": "tinker",
+          "title": "Tinker",
+          "aspect": 1.2135922330097086,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/437622b036d94878a2ee612cdc37b62d.HD-720p-1.6Mbps-79636459.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/437622b036d94878a2ee612cdc37b62d.thumbnail.0000000000-750x618.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Tinker",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/437622b036d94878a2ee612cdc37b62d.HD-720p-1.6Mbps-79636459.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/437622b036d94878a2ee612cdc37b62d.thumbnail.0000000000-750x618.jpg",
+            "link": "https://x.com/rousseaukazi/status/2038720858521301183?s=20"
+          },
+          "wrapperStyle": "--hero-card-delay:2.92s;--card-x:350px;--card-y:700px;--card-dur:1.9s;--card-bg:#fff"
+        },
+        {
+          "slug": "racing",
+          "title": "Shopify Racing",
+          "aspect": 1.2116316639741518,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/b4aa3c14ebaa4f9ab37581d4eff2c821.HD-1080p-3.3Mbps-79589311.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/hero-racing-midposter-750x619.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Shopify Racing",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/b4aa3c14ebaa4f9ab37581d4eff2c821.HD-1080p-3.3Mbps-79589311.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/hero-racing-midposter-1200x991.jpg",
+            "link": "http://racing.shop/"
+          },
+          "wrapperStyle": "--hero-card-delay:3.12s;--card-x:350px;--card-y:800px;--card-dur:2.1s;--card-bg:#fff"
+        },
+        {
+          "slug": "artifact",
+          "title": "Artifact Identity",
+          "aspect": 1.2116316639741518,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1b358e5079a74f4da68611480133e0cc.HD-1080p-7.2Mbps-79589195.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/1b358e5079a74f4da68611480133e0cc.thumbnail.0000000000-750x619.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Artifact Identity",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/1b358e5079a74f4da68611480133e0cc.HD-1080p-7.2Mbps-79589195.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/1b358e5079a74f4da68611480133e0cc.thumbnail.0000000000-1200x990.jpg",
+            "link": "https://x.com/YaelBienenstock/status/2020556009186430985/video/1"
+          },
+          "wrapperStyle": "--hero-card-delay:3.3200000000000003s;--card-x:350px;--card-y:900px;--card-dur:1.5s;--card-bg:#fff"
+        },
+        {
+          "slug": "luke-prototype-1",
+          "title": "Visual Search",
+          "aspect": 0.5882352941176471,
+          "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/6eb7750f700b4aa495c1f760437f4172.HD-1080p-7.2Mbps-79590119.optimized.mp4",
+          "posterSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/6eb7750f700b4aa495c1f760437f4172.thumbnail.0000000000-750x1275.jpg",
+          "modal": {
+            "type": "video",
+            "title": "Visual Search",
+            "src": "https://cdn.shopify.com/shopify-design-cms-media/media/6eb7750f700b4aa495c1f760437f4172.HD-1080p-7.2Mbps-79590119.optimized.mp4",
+            "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/6eb7750f700b4aa495c1f760437f4172.thumbnail.0000000000-1200x2040.jpg",
+            "link": null
+          },
+          "wrapperStyle": "--hero-card-delay:3.5200000000000005s;--card-x:350px;--card-y:1000px;--card-dur:1.7s;--card-bg:#fff"
+        }
+      ]
+    }
+  ],
+  "carouselCards": [
+    {
+      "slug": "dive-club-derek-briggs",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "fe432a",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Dive Club",
+      "footerRight": "Derek Briggs",
+      "bgText": "Dive Club",
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/derek-dive-club-cover.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/derek-dive-club-cover-400x500.jpg"
+      ],
+      "style": "--card-bg:#fe432a;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:1.3deg;--carousel-enter-delay:0ms;--carousel-enter-index-offset:-8.5",
+      "modal": {
+        "type": "video",
+        "title": "Dive Club",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/derek-dive-club-cover.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/derek-dive-club-cover-400x500.jpg",
+        "link": "https://www.youtube.com/watch?v=r4IW73e6tE4",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "grace-notes",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "image",
+      "bg": "0225ac",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Grace notes",
+      "footerRight": "Oct 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": "Grace notes",
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/grace-notes-cover-400x500.jpg"
+      ],
+      "style": "--card-bg:#0225ac;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:-2.1deg;--carousel-enter-delay:90ms;--carousel-enter-index-offset:-7.5",
+      "modal": {
+        "type": "article",
+        "title": "Why small details are worth it, even when you can't prove it",
+        "subtitle": "In Stock · Shopify · October 28, 2026",
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/grace-notes-cover-400x500.jpg",
+        "link": "https://shopify.substack.com/p/grace-notes",
+        "articleHeadline": "Grace notes",
+        "articleBody": "<p><img src=\"https://cdn.shopify.com/shopify-design-cms-media/media/grace-notes-cover.png\" alt=\"The power of the grace note\" style=\"display:block;width:100%;height:auto;margin:0 0 24px\" /></p><p>Shopify designers share the small brand details that make customers feel someone cared, from thoughtful packaging to memorable moments in a product.</p><p><a href=\"https://shopify.substack.com/p/grace-notes\" target=\"_blank\" rel=\"noopener noreferrer\">Read the full story on In Stock →</a></p>",
+        "headlineColor": "#0225ac",
+        "srcs": null
+      }
+    },
+    {
+      "slug": "the-new-full-stack-designer",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "1c3b36",
+      "fg": "6bff91",
+      "footerFg": "ffffff",
+      "footerLeft": "Y Combinator",
+      "footerRight": "Marvin Schwaibold",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/full-stack-designer-cover-speaker.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/full-stack-designer-cover-speaker-400x500.jpg"
+      ],
+      "style": "--card-bg:#1c3b36;--card-fg:#6bff91;--card-footer-fg:#ffffff;--media-rotation:2.9deg;--carousel-enter-delay:180ms;--carousel-enter-index-offset:-6.5",
+      "modal": {
+        "type": "video",
+        "title": "Y Combinator",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/full-stack-designer-cover-speaker.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/full-stack-designer-cover-speaker-400x500.jpg",
+        "link": "https://www.youtube.com/watch?v=eojywvxqoLc",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "against-nostalgia",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "dfd5cb",
+      "fg": "1c3b36",
+      "footerFg": "000000",
+      "footerLeft": "Against Nostalgia",
+      "footerRight": "Elizabeth Goodspeed",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/against-nostalgia-preview.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/against-nostalgia-poster-400x500.jpg"
+      ],
+      "style": "--card-bg:#dfd5cb;--card-fg:#1c3b36;--card-footer-fg:#000000;--media-rotation:-2.8deg;--carousel-enter-delay:270ms;--carousel-enter-index-offset:-5.5",
+      "modal": {
+        "type": "video",
+        "title": "Against Nostalgia",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/against-nostalgia-preview.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/against-nostalgia-poster-400x500.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "maggiefost-dailycreative",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "ffaac7",
+      "fg": "fe432a",
+      "footerFg": "000000",
+      "footerLeft": "Fingerprints are the work",
+      "footerRight": "Maggie Fost",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/instagram-reel-DdJpj89p7ou.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/DailyCreative-400x210.webp"
+      ],
+      "style": "--card-bg:#ffaac7;--card-fg:#fe432a;--card-footer-fg:#000000;--media-rotation:1.8deg;--carousel-enter-delay:360ms;--carousel-enter-index-offset:-4.5",
+      "modal": {
+        "type": "video",
+        "title": "Fingerprints are the work",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/instagram-reel-DdJpj89p7ou.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/DailyCreative-400x210.webp",
+        "link": "https://podcast.toddhenry.com/the-fingerprints-are-the-work-maggie-fost-vp-of-design-at-shopify/",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "designerfund",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "6bff91",
+      "fg": "1c3b36",
+      "footerFg": "000000",
+      "footerLeft": "Designer Fund",
+      "footerRight": "Case Study",
+      "bgText": "Designer Fund",
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-clip-2.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-still-alt-400x500.jpg"
+      ],
+      "style": "--card-bg:#6bff91;--card-fg:#1c3b36;--card-footer-fg:#000000;--media-rotation:-1.6deg;--carousel-enter-delay:450ms;--carousel-enter-index-offset:-3.5",
+      "modal": {
+        "type": "video",
+        "title": "Designer Fund",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-clip-2.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-still-alt-400x500.jpg",
+        "link": "https://designerfund.substack.com/p/ai-design-shopify",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "andy-thelander-codrops-everywhere",
+      "variant": "text",
+      "assetMode": null,
+      "mediaType": null,
+      "bg": "4f2730",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Andy Thelander",
+      "footerRight": "JUN 2026",
+      "bgText": null,
+      "bgImage": "/carousel/article-bg-2.png",
+      "heading": "Technical Walkthrough of Spring 2026 Editions",
+      "videoSrc": null,
+      "imageSrcs": [],
+      "style": "--card-bg:#4f2730;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:2.7deg;--carousel-enter-delay:540ms;--carousel-enter-index-offset:-2.5",
+      "modal": {
+        "type": "article",
+        "title": "Codrops",
+        "subtitle": "Andy Thelander · June 26, 2026",
+        "src": null,
+        "poster": null,
+        "link": "https://tympanus.net/codrops/2026/06/26/engineering-the-web-experience-behind-shopifys-spring-26-edition-everywhere/",
+        "articleHeadline": "Technical Walkthrough of Spring 2026 Editions",
+        "articleBody": "Andy Thelander shares the rendering architecture, custom tools, and performance techniques behind Shopify’s Spring ’26 Edition: Everywhere. Read the full case study on Codrops.",
+        "headlineColor": "#4f2730",
+        "srcs": null
+      }
+    },
+    {
+      "slug": "config-warm-up",
+      "variant": "asset",
+      "assetMode": "stack",
+      "mediaType": "image",
+      "bg": "bfff04",
+      "fg": "1c3b36",
+      "footerFg": "000000",
+      "footerLeft": "Config Warm Up",
+      "footerRight": "JUN 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-21-400x300.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-30-400x300.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-69-400x300.jpg"
+      ],
+      "style": "--card-bg:#bfff04;--card-fg:#1c3b36;--card-footer-fg:#000000;--media-rotation:-3.0deg;--carousel-enter-delay:630ms;--carousel-enter-index-offset:-1.5",
+      "modal": {
+        "type": "photo-group",
+        "title": "Config Warm Up",
+        "subtitle": null,
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-21-400x300.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": [
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-21-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-30-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-69-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-31-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-19-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-10-800x600.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Config%202026%20-%20Bar%20Part%20Time-9-800x600.jpg"
+        ]
+      }
+    },
+    {
+      "slug": "demos-jun-2026",
+      "variant": "asset",
+      "assetMode": "stack",
+      "mediaType": "image",
+      "bg": "b8c4db",
+      "fg": "4f2730",
+      "footerFg": "000000",
+      "footerLeft": "NYC Housewarming + Demo Night",
+      "footerRight": "JUN 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-140-400x225.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-10-400x225.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-17-400x225.jpg"
+      ],
+      "style": "--card-bg:#b8c4db;--card-fg:#4f2730;--card-footer-fg:#000000;--media-rotation:2.3deg;--carousel-enter-delay:720ms;--carousel-enter-index-offset:-0.5",
+      "modal": {
+        "type": "photo-group",
+        "title": "NYC Housewarming + Demo Night",
+        "subtitle": null,
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-140-400x225.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": [
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-140-800x450.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-10-800x450.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-17-800x450.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-27-800x1423.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-48-800x1423.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-151-800x450.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20June%202026-143-800x450.jpg"
+        ]
+      }
+    },
+    {
+      "slug": "DAP",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "0225ac",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Design Apprentice Program",
+      "footerRight": "Learn More",
+      "bgText": "DAP",
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/clip-604.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/poster-604-400x500.jpg"
+      ],
+      "style": "--card-bg:#0225ac;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:-1.1deg;--carousel-enter-delay:810ms;--carousel-enter-index-offset:0.5",
+      "modal": {
+        "type": "video",
+        "title": "Design Apprentice Program",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/clip-604.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/poster-604-400x500.jpg",
+        "link": "https://shopify.design/dap",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "dive-club-katarina",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "fe432a",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Dive Club",
+      "footerRight": "Katarina Batina",
+      "bgText": "Dive Club",
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-dive-club-d.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Comp%201%20(0-00-01-17)-400x500.jpg"
+      ],
+      "style": "--card-bg:#fe432a;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:2.4deg;--carousel-enter-delay:900ms;--carousel-enter-index-offset:1.5",
+      "modal": {
+        "type": "video",
+        "title": "Dive Club",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/katarina-dive-club-d.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Comp%201%20(0-00-01-17)-400x500.jpg",
+        "link": "https://www.youtube.com/watch?v=0YjO7wShTkQ&t=1371s",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "webby-2026",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "4e4e4e",
+      "fg": "cccccc",
+      "footerFg": "ffffff",
+      "footerLeft": "We won a Webby!",
+      "footerRight": "2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/73288b47_6940c05bdde89526865776-1.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2011.36.01%E2%80%AFAM-400x385.png"
+      ],
+      "style": "--card-bg:#4e4e4e;--card-fg:#cccccc;--card-footer-fg:#ffffff;--media-rotation:-3.0deg;--carousel-enter-delay:990ms;--carousel-enter-index-offset:2.5",
+      "modal": {
+        "type": "video",
+        "title": "We won a Webby!",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/73288b47_6940c05bdde89526865776-1.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Screenshot%202026-05-14%20at%2011.36.01%E2%80%AFAM-400x385.png",
+        "link": "https://winners.webbyawards.com/2026/websites-and-mobile-sites/features-design/best-home-page/372642/the-renaissance-edition",
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "design-md-reel",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "dfd5cb",
+      "fg": "1c3b36",
+      "footerFg": "000000",
+      "footerLeft": "DESIGN.MD REEL",
+      "footerRight": "APR 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/Shopify%20Revisions%2048-54%204x5.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Shopify%20Revisions%2048-54%20first-frame-400x500.jpg"
+      ],
+      "style": "--card-bg:#dfd5cb;--card-fg:#1c3b36;--card-footer-fg:#000000;--media-rotation:2.6deg;--carousel-enter-delay:1080ms;--carousel-enter-index-offset:3.5",
+      "modal": {
+        "type": "video",
+        "title": "DESIGN.MD REEL",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/Shopify%20Revisions%2048-54%204x5.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Shopify%20Revisions%2048-54%20first-frame-400x500.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "demos-apr-2026",
+      "variant": "asset",
+      "assetMode": "stack",
+      "mediaType": "image",
+      "bg": "b8c4db",
+      "fg": "4f2730",
+      "footerFg": "000000",
+      "footerLeft": "Demo Night",
+      "footerRight": "APR 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-6-400x267.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%206-400x711.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%205-400x711.jpg"
+      ],
+      "style": "--card-bg:#b8c4db;--card-fg:#4f2730;--card-footer-fg:#000000;--media-rotation:-1.5deg;--carousel-enter-delay:1170ms;--carousel-enter-index-offset:4.5",
+      "modal": {
+        "type": "photo-group",
+        "title": "Demo Night",
+        "subtitle": null,
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-6-400x267.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": [
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-6-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%206-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%205-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-44-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%207-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-5-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-36-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-35-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%204-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%202-800x1422.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Demo%20Night%20April%202026-16-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/FullSizeRender_VSCO%203-800x1422.jpg"
+        ]
+      }
+    },
+    {
+      "slug": "design-md",
+      "variant": "asset",
+      "assetMode": "stack",
+      "mediaType": "image",
+      "bg": "4f2730",
+      "fg": "fe432a",
+      "footerFg": "ffffff",
+      "footerLeft": "design.md",
+      "footerRight": "APR 2026",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-129-400x267.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-99-400x267.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-71-400x600.jpg"
+      ],
+      "style": "--card-bg:#4f2730;--card-fg:#fe432a;--card-footer-fg:#ffffff;--media-rotation:1.9deg;--carousel-enter-delay:1260ms;--carousel-enter-index-offset:5.5",
+      "modal": {
+        "type": "photo-group",
+        "title": "design.md",
+        "subtitle": null,
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-129-400x267.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": [
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-129-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-99-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-71-800x1200.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-30-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-79-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-39-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-81-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-137-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-107-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-119-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-124-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-143-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-131-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-103-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-9-800x1200.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/Design%20dot%20MD%20-%20April%202026-8-800x1200.jpg"
+        ]
+      }
+    },
+    {
+      "slug": "building-artifact",
+      "variant": "text",
+      "assetMode": null,
+      "mediaType": null,
+      "bg": "0225ac",
+      "fg": "ffaac7",
+      "footerFg": "ffffff",
+      "footerLeft": "Product Design Studio",
+      "footerRight": "April 2026",
+      "bgText": null,
+      "bgImage": "/carousel/article-bg-1.png",
+      "heading": "Building Artifact",
+      "videoSrc": null,
+      "imageSrcs": [],
+      "style": "--card-bg:#0225ac;--card-fg:#ffaac7;--card-footer-fg:#ffffff;--media-rotation:-2.9deg;--carousel-enter-delay:1350ms;--carousel-enter-index-offset:6.5",
+      "modal": {
+        "type": "article",
+        "title": "Product Design Studio",
+        "subtitle": "April 2026",
+        "src": null,
+        "poster": null,
+        "link": null,
+        "articleHeadline": "Building Artifact",
+        "articleBody": "<p>Hours before a review, we had the work spread across four different formats: an After Effects MP4, a Figma file, an Origami prototype, and a Quick-hosted website, but no cohesive way to present it all together. So we did what felt natural at Shopify: we hacked something. A blank HTML page, a horizontal carousel with overflow scroll, an iframe, an embedded video. It took less than an hour. We used it to give the presentation that afternoon, scrolling left to right through each piece as we talked through the narrative. It worked.</p><p>That kind of improvisation is common here. Shopify has long been a company of tinkerers — people who default to building over buying, who reach for code before they reach for a vendor. AI has only accelerated this. Across the organization, designers, engineers, PMs, and even non-technical teams are now building tools, prototypes, and internal utilities that would have taken weeks a few years ago. When there’s a gap in the workflow, the default response is no longer “find a SaaS tool.” It’s “build something.”</p><p>But this bias toward making has a downside: every project generates a trail of outputs — static images, motion files, coded prototypes hosted on Quick, Figma explorations, pieces of writing — scattered across formats and platforms with no real way to connect them. Good work gets lost. Concepts that did not survive a review disappear into folders. Prototypes that inspired a team internally never reach the broader organization. The issue was never making things. It was finding it later, and understanding where it came from. </p><p>We built Artifact to solve this, and we built it entirely in code. The first prototype was that crude carousel, and from there we extended outward: a slider to control how many columns were visible at once, support for additional media types, grouping, pages. Only after the full interaction model was working did we open Figma and spend a day or two designing components for patterns we had already proven in the product itself. The tool informed the design, not the other way around.</p><p>The pivot came during a project review. As we were walking through the work, one of the directors stopped us and asked, “What are you using to present this?”. The whole conversation shifted. She saw something we had been too close to notice — the container was as valuable as the content. She wanted it rolled out across the organization.</p><p>Shopify already had Studio, an internal Dribbble-like tool for the design org. But it lacked a real feedback loop: uploads were sporadic, engagement was low, and little happened after something was posted. We merged Studio into Artifact, creating two sides: a feed for publishing and discovery, and a project view for organizing work into collections and pages. That made unfinished, unshipped, or previously abandoned work useful again, letting one team’s artifacts become another team’s reference point.</p><p>Adoption has been strong. We connected a Slack feedback channel to an internal agent that turns feature requests and bug reports into pull requests against the Artifact repo, so the broader design org can now contribute to the tool directly. What started as a hack built in under an hour before a presentation is now shared infrastructure — a place where work accumulates rather than evaporates.</p><p>The lesson we keep returning to is bigger than Artifact. The best internal tools do not begin with a roadmap; they begin with an immediate problem, solved out of necessity.</p>",
+        "headlineColor": "#0225ac",
+        "srcs": null
+      }
+    },
+    {
+      "slug": "sneak-peek",
+      "variant": "asset",
+      "assetMode": "single",
+      "mediaType": "video",
+      "bg": "1c3b36",
+      "fg": "6bff91",
+      "footerFg": "ffffff",
+      "footerLeft": "Sneak Peek",
+      "footerRight": "Kazden Cattapan",
+      "bgText": "Sneak Peek",
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": "https://cdn.shopify.com/shopify-design-cms-media/media/ff4a6e5701ad4a04a6cc08467aa91f98.HD-1080p-7.2Mbps-80133154.mp4",
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/ff4a6e5701ad4a04a6cc08467aa91f98.thumbnail.0000000000-400x471.jpg"
+      ],
+      "style": "--card-bg:#1c3b36;--card-fg:#6bff91;--card-footer-fg:#ffffff;--media-rotation:2.9deg;--carousel-enter-delay:1440ms;--carousel-enter-index-offset:7.5",
+      "modal": {
+        "type": "video",
+        "title": "Sneak Peek",
+        "subtitle": null,
+        "src": "https://cdn.shopify.com/shopify-design-cms-media/media/ff4a6e5701ad4a04a6cc08467aa91f98.HD-1080p-7.2Mbps-80133154.mp4",
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/ff4a6e5701ad4a04a6cc08467aa91f98.thumbnail.0000000000-400x471.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": null
+      }
+    },
+    {
+      "slug": "demo-night",
+      "variant": "asset",
+      "assetMode": "stack",
+      "mediaType": "image",
+      "bg": "b8c4db",
+      "fg": "4f2730",
+      "footerFg": "000000",
+      "footerLeft": "Demo Night",
+      "footerRight": "Nov 2025",
+      "bgText": null,
+      "bgImage": null,
+      "heading": null,
+      "videoSrc": null,
+      "imageSrcs": [
+        "https://cdn.shopify.com/shopify-design-cms-media/media/demo-5-400x399.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/demo-2-400x400.jpg",
+        "https://cdn.shopify.com/shopify-design-cms-media/media/demo-4-400x545.jpg"
+      ],
+      "style": "--card-bg:#b8c4db;--card-fg:#4f2730;--card-footer-fg:#000000;--media-rotation:-2.0deg;--carousel-enter-delay:1530ms;--carousel-enter-index-offset:8.5",
+      "modal": {
+        "type": "photo-group",
+        "title": "Demo Night",
+        "subtitle": "Oct 8 2025",
+        "src": null,
+        "poster": "https://cdn.shopify.com/shopify-design-cms-media/media/demo-5-400x399.jpg",
+        "link": null,
+        "articleHeadline": null,
+        "articleBody": null,
+        "headlineColor": null,
+        "srcs": [
+          "https://cdn.shopify.com/shopify-design-cms-media/media/demo-5-800x798.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/demo-2-800x800.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/demo-4-800x1089.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/demo-3-800x533.jpg",
+          "https://cdn.shopify.com/shopify-design-cms-media/media/demo-1-800x1200.jpg"
+        ]
+      }
+    }
+  ]
+}
